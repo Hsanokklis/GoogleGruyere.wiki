@@ -2,7 +2,7 @@
 
 ### 1. [[File Upload XSS]] 
 ### 2. [[Reflected XSS]] 
-### 3. [[Store XSS]] 
+### 3. [[Stored XSS]] 
 ### 4. [[Stored XSS via HTML Attribute]] 
 ### 5. [[Stored XSS via AJAX]] 
 ### 6. [[Reflected XSS via AJAX]]
