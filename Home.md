@@ -12,7 +12,7 @@ _Make sure you read everything in [Lab Information](https://github.com/Hsanokkli
 
 ### [Start the Lab here](https://google-gruyere.appspot.com/start)
 
-### Challenge page 
+### [[Challenge page]] 
 
 ## Lab Information
 
