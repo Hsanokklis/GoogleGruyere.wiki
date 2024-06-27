@@ -2,7 +2,7 @@
 
 > ## $Acknowledgement$
 > 
-> _Google Gruyere is a vulnerable website, with the purpose of being broken. It is a safe environment for those who want to practice hacking methods to learn and experiment. The purpose of this wiki is to document the methods I use to parse the challenges of the Google Gruyere Website. Replicating of these methods on actual websites may cause legal repercussions. 
+> _Google Gruyere is a vulnerable website, with the purpose of being broken. It is a safe environment for those who want to practice hacking methods to learn and experiment. The purpose of this wiki is to document the methods I use to parse the challenges of the Google Gruyere Website. Replicating of these methods on actual websites may cause legal repercussions._
 ## Links
 
 _Make sure you read everything in [Lab Information](https://github.com/Hsanokklis/GoogleGruyere/wiki/Home/_edit#lab-information) on the site or below before you start!_ 
